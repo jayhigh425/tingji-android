@@ -1,0 +1,31 @@
+# Compiler output, Android signing material and local secrets
+/gen/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.dpapi
+*.pem
+*.key
+local.properties
+keystore.properties
+.env
+.env.*
+
+# Unpacked source recordings and local data
+/assets/*.mp3
+*.wav
+*.audio
+*.log
+*.bak
+__pycache__/
+*.pyc
+.gradle/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

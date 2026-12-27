@@ -1,0 +1,21 @@
+v1.2.0 | vivo Android 17 | isolated, muted test build
+hr 32 topics, 61 passages, 10 chapters: entire first + second pass byte checks OK
+policy 27 topics, 54 passages, 9 chapters: entire first + second pass byte checks OK
+upgrade moves automatic markers, keeps manual bounds and resume position OK
+hr 61 real text taps map to exact PCM frames; long press, paragraph, topic, chapter, hide/reveal OK
+policy 54 real text taps map to exact PCM frames; long press, paragraph, topic, chapter, hide/reveal OK
+seek PCM 测评工具、信度与效度 target=535609 now=535903 service=true
+A-B 1.15s at 1.25x, 3 boundaries in 2853ms
+2s recall pause and auto resume OK
+auto next to 培训、开发与需求分析
+policy course 1.5x and stop OK
+preview restored A, B and previous progress
+saved ranges, cross-course list, learning state, resume data OK
+review backup restore, no overwrite, duplicate prevention and course check OK
+local MP3 import, JSON import, playback OK
+whole course end repeat OK
+background loop, foreground service and MediaSession OK
+media controls previous, next, pause, resume OK
+rapid seeks, 8x minimum length at double speed and timer stop OK
+3-pass auto next, selected passage, headphone removal pause OK
+ALL CHECKS PASSED

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.studyloop.listen.qa.test" android:versionCode="1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+    <application android:testOnly="true" android:label="听记 · 本地验证" android:allowBackup="false" android:hasCode="true"/>
+    <instrumentation android:name="cn.studyloop.listen.Verify" android:targetPackage="cn.studyloop.listen.qa" android:label="听记验证" />
+</manifest>
